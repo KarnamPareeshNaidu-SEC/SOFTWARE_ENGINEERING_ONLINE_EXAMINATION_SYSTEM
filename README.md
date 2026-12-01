@@ -105,7 +105,7 @@ Describe the steps performed in a UML use case.
 
 ## OUTPUT:
 
-![alt text](image-4.png)
+![alt text](image-6.png)
 
 # SEQUENCE DIAGRAM
 
